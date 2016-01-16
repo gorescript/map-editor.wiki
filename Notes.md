@@ -4,7 +4,16 @@
 ### Segment
 
 ### Sector
-- `useVertexColors` is only used for doors and elevators
+
+#### Door & Elevator
+- `useVertexColors`
+- `sideTexId`
+
+#### Door
+- `ceilTexId`
+
+#### Elevator
+- `floorTexId`
 
 ### Entity
 
