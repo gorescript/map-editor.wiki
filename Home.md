@@ -2,6 +2,7 @@
 
 Clone this repo and run the following commands in its root folder (`/map-editor`):
 - `npm install -g webpack`
+- `npm install -g gulp`
 - `npm install`
 - `gulp`
 
