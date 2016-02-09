@@ -1,4 +1,4 @@
-# Setup guide (running the map editor locally)
+# Setup guide
 
 Clone this repo and run the following commands in its root folder (`/map-editor`):
 - `npm install -g webpack`
